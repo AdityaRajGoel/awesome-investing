@@ -196,6 +196,7 @@
 -   [Find My Moat](https://findmymoat.com/) - Investing Tools Directory
 -   [CalcFi](https://calcfi.app/) - 312+ free financial calculators (compound interest, FIRE number, retirement, investment returns, tax brackets). No signup, no ads.
 -   [FinancialData.Net](https://financialdata.net/) - Financial datasets (stock market data, financial statements, sustainability data, and more).
+-   [Rajat Finance](https://www.sphpnp.com/) - Free, open-source research site for Indian stocks: NSE/BSE stock pages, a screener, IPOs, F&O data, mutual funds and FII/DII flows. No login. [Source](https://github.com/AdityaRajGoel/sphpnp)
 
 ---
 
